@@ -1,0 +1,45 @@
+import React, { useEffect, useState } from 'react'
+import { SlArrowRightCircle } from "react-icons/sl";
+import Jobscard from './Jobscard';
+export default function Jobs({data}) {
+    // console.log(data)
+
+const [view,setView]=useState([])
+const [viewall,setViewall]=useState(false)
+useEffect(()=>{
+
+  if(viewall){
+    setView(data)
+  }
+  else{
+    setView(data.slice(0,12))
+  }
+},[data,viewall])
+// console.log(view)
+
+  return (
+    <div>
+
+  <div className='grid grid-cols-1 md:grid-cols-3 lg:grid-cols-4 gap-4 mx-auto'>
+    {
+      view.map((job)=><Jobscard job={job} key={job.id}></Jobscard>)
+    }
+  </div>
+
+  <div onClick={()=>{
+    setViewall(all=>!all)
+    if(viewall){
+      window.scrollTo(0,0)
+    }
+  }} className='flex justify-center my-6'>
+  <div className="relative group inline-block pb-1">
+  <span className="text-lg hover:text-green-500">{viewall?'Less Then':<div className='flex items-center gap-2 hover:text-green-500'>
+    <p>See More Companies</p>
+    <SlArrowRightCircle />
+  </div>}</span>
+  <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-green-500 transition-all duration-500 group-hover:w-full"></span>
+</div>
+  </div>
+    </div>
+  )
+}

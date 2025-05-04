@@ -1,7 +1,20 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { CiCircleCheck } from "react-icons/ci";
 import { NavLink } from 'react-router';
+import Jobs from './jobs';
 export default function HomeComponent() {
+
+const [data,setData]=useState([])
+
+useEffect(()=>{
+       const jobs = async()=>{
+      const res = await fetch('/jobs.json')
+      const j = await res.json()
+      setData(j)
+    }
+    jobs()
+},[])
+
   return (
     <>
     <div className='bg-red-50 py-16 px-2'>
@@ -45,7 +58,9 @@ export default function HomeComponent() {
         <h3 className='text-center font-semibold text-2xl'>Popular Jobs</h3>
         <p className='text-center text-gray-500 pt-3'>Search all the open positions on the web. Get your own personalized salary <br />estimate. Read reviews on over 30000+ companies worldwide.</p>
     </div>
-    
+    <div className='flex justify-center mx-auto'>
+    <Jobs data={data}/>
+    </div>
     </>
   )
 }

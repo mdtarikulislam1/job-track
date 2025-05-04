@@ -1,0 +1,323 @@
+[
+    {
+      "id": "1",
+      "name": "TechNova Ltd.",
+      "logo": "https://i.ibb.co/1.png",
+      "location": "Dhaka",
+      "website": "https://technova.com",
+      "industry": "IT",
+      "jobs": [
+        {
+          "id": "job-001",
+          "title": "Frontend Developer",
+          "bannerImage": "image1.png",
+          "location": "Remote",
+          "salary": "20k-30k",
+          "jobType": "Full-time",
+          "description": "Build and maintain UI components",
+          "requirements": ["HTML", "CSS", "JavaScript"]
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "AgroFuture",
+      "logo": "https://i.ibb.co/2.png",
+      "location": "Khulna",
+      "website": "https://agrofuture.com",
+      "industry": "Agriculture",
+      "jobs": [
+        {
+          "id": "job-002",
+          "title": "Field Analyst",
+          "bannerImage": "image2.png",
+          "location": "On-site",
+          "salary": "15k-25k",
+          "jobType": "Contract",
+          "description": "Survey field data and report",
+          "requirements": ["Excel", "Field Work", "Reporting"]
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "MediCare",
+      "logo": "https://i.ibb.co/3.png",
+      "location": "Chittagong",
+      "website": "https://medicare.com",
+      "industry": "Healthcare",
+      "jobs": [
+        {
+          "id": "job-003",
+          "title": "Data Entry Assistant",
+          "bannerImage": "image3.png",
+          "location": "On-site",
+          "salary": "10k-18k",
+          "jobType": "Part-time",
+          "description": "Insert patient records into system",
+          "requirements": ["Typing", "MS Office", "Accuracy"]
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "EduSoft",
+      "logo": "https://i.ibb.co/4.png",
+      "location": "Sylhet",
+      "website": "https://edusoft.com",
+      "industry": "Education",
+      "jobs": [
+        {
+          "id": "job-004",
+          "title": "React Developer",
+          "bannerImage": "image4.png",
+          "location": "Remote",
+          "salary": "25k-35k",
+          "jobType": "Full-time",
+          "description": "Develop and maintain learning platform",
+          "requirements": ["React", "Tailwind", "Git"]
+        }
+      ]
+    },
+    {
+      "id": "5",
+      "name": "BuildBangla",
+      "logo": "https://i.ibb.co/5.png",
+      "location": "Rajshahi",
+      "website": "https://buildbangla.com",
+      "industry": "Construction",
+      "jobs": [
+        {
+          "id": "job-005",
+          "title": "Project Supervisor",
+          "bannerImage": "image5.png",
+          "location": "On-site",
+          "salary": "30k-45k",
+          "jobType": "Full-time",
+          "description": "Oversee building projects",
+          "requirements": ["Leadership", "Planning", "AutoCAD"]
+        }
+      ]
+    },
+    {
+      "id": "6",
+      "name": "EcoCart",
+      "logo": "https://i.ibb.co/6.png",
+      "location": "Barisal",
+      "website": "https://ecocart.com",
+      "industry": "E-Commerce",
+      "jobs": [
+        {
+          "id": "job-006",
+          "title": "UI Designer",
+          "bannerImage": "image6.png",
+          "location": "Remote",
+          "salary": "20k-30k",
+          "jobType": "Full-time",
+          "description": "Design mobile and web UI",
+          "requirements": ["Figma", "UX", "Creativity"]
+        }
+      ]
+    },
+    {
+      "id": "7",
+      "name": "NewsTime",
+      "logo": "https://i.ibb.co/7.png",
+      "location": "Dhaka",
+      "website": "https://newstime.com",
+      "industry": "Media",
+      "jobs": [
+        {
+          "id": "job-007",
+          "title": "Content Writer",
+          "bannerImage": "image7.png",
+          "location": "Remote",
+          "salary": "15k-22k",
+          "jobType": "Part-time",
+          "description": "Write articles for online news",
+          "requirements": ["English", "Research", "Writing"]
+        }
+      ]
+    },
+    {
+      "id": "8",
+      "name": "SmartTech",
+      "logo": "https://i.ibb.co/8.png",
+      "location": "Dhaka",
+      "website": "https://smarttech.com",
+      "industry": "IT",
+      "jobs": [
+        {
+          "id": "job-008",
+          "title": "Backend Developer",
+          "bannerImage": "image8.png",
+          "location": "Remote",
+          "salary": "30k-40k",
+          "jobType": "Full-time",
+          "description": "Build APIs with Node.js",
+          "requirements": ["Node.js", "MongoDB", "Express"]
+        }
+      ]
+    },
+    {
+      "id": "9",
+      "name": "Foodie",
+      "logo": "https://i.ibb.co/9.png",
+      "location": "Dhaka",
+      "website": "https://foodie.com",
+      "industry": "Food Delivery",
+      "jobs": [
+        {
+          "id": "job-009",
+          "title": "Delivery Rider",
+          "bannerImage": "image9.png",
+          "location": "Dhaka",
+          "salary": "12k-18k",
+          "jobType": "Shift-based",
+          "description": "Deliver food to customers",
+          "requirements": ["Driving", "Smartphone", "Punctuality"]
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "FinSolve",
+      "logo": "https://i.ibb.co/10.png",
+      "location": "Dhaka",
+      "website": "https://finsolve.com",
+      "industry": "Finance",
+      "jobs": [
+        {
+          "id": "job-010",
+          "title": "Accounts Manager",
+          "bannerImage": "image10.png",
+          "location": "On-site",
+          "salary": "35k-50k",
+          "jobType": "Full-time",
+          "description": "Manage company finances",
+          "requirements": ["Accounting", "Excel", "Teamwork"]
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "GreenEnergy",
+      "logo": "https://i.ibb.co/11.png",
+      "location": "Mymensingh",
+      "website": "https://greenenergy.com",
+      "industry": "Energy",
+      "jobs": [
+        {
+          "id": "job-011",
+          "title": "Solar Engineer",
+          "bannerImage": "image11.png",
+          "location": "Field",
+          "salary": "40k-55k",
+          "jobType": "Full-time",
+          "description": "Install and test solar systems",
+          "requirements": ["Engineering", "Solar", "Wiring"]
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "BDFashion",
+      "logo": "https://i.ibb.co/12.png",
+      "location": "Narayanganj",
+      "website": "https://bdfashion.com",
+      "industry": "Garments",
+      "jobs": [
+        {
+          "id": "job-012",
+          "title": "Quality Checker",
+          "bannerImage": "image12.png",
+          "location": "Factory",
+          "salary": "15k-20k",
+          "jobType": "Full-time",
+          "description": "Check product quality",
+          "requirements": ["Attention to Detail", "QC", "Reporting"]
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "StudyHive",
+      "logo": "https://i.ibb.co/13.png",
+      "location": "Dhaka",
+      "website": "https://studyhive.com",
+      "industry": "Education",
+      "jobs": [
+        {
+          "id": "job-013",
+          "title": "Course Instructor",
+          "bannerImage": "image13.png",
+          "location": "Online",
+          "salary": "20k-35k",
+          "jobType": "Part-time",
+          "description": "Teach coding courses online",
+          "requirements": ["JS", "Communication", "Zoom"]
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "CleanCity",
+      "logo": "https://i.ibb.co/14.png",
+      "location": "Dhaka",
+      "website": "https://cleancity.com",
+      "industry": "Environment",
+      "jobs": [
+        {
+          "id": "job-014",
+          "title": "Cleaner",
+          "bannerImage": "image14.png",
+          "location": "City Area",
+          "salary": "10k-15k",
+          "jobType": "Shift-based",
+          "description": "Maintain city cleanliness",
+          "requirements": ["Discipline", "Punctuality"]
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "name": "DevHouse",
+      "logo": "https://i.ibb.co/15.png",
+      "location": "Dhaka",
+      "website": "https://devhouse.com",
+      "industry": "Software",
+      "jobs": [
+        {
+          "id": "job-015",
+          "title": "Full Stack Developer",
+          "bannerImage": "image15.png",
+          "location": "Remote",
+          "salary": "40k-60k",
+          "jobType": "Full-time",
+          "description": "Build complete web apps",
+          "requirements": ["React", "Node.js", "MongoDB"]
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "name": "BizGrow",
+      "logo": "https://i.ibb.co/16.png",
+      "location": "Dhaka",
+      "website": "https://bizgrow.com",
+      "industry": "Marketing",
+      "jobs": [
+        {
+          "id": "job-016",
+          "title": "Digital Marketer",
+          "bannerImage": "image16.png",
+          "location": "Remote",
+          "salary": "25k-35k",
+          "jobType": "Full-time",
+          "description": "Run social media ads",
+          "requirements": ["Facebook Ads", "SEO", "Analytics"]
+        }
+      ]
+    }
+  ]
+  
