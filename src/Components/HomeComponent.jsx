@@ -58,7 +58,7 @@ useEffect(()=>{
         <h3 className='text-center font-semibold text-2xl'>Popular Jobs</h3>
         <p className='text-center text-gray-500 pt-3'>Search all the open positions on the web. Get your own personalized salary <br />estimate. Read reviews on over 30000+ companies worldwide.</p>
     </div>
-    <div className='flex justify-center mx-auto'>
+    <div className='flex justify-center mx-2'>
     <Jobs data={data}/>
     </div>
     </>
