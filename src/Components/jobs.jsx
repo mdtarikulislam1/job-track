@@ -20,7 +20,7 @@ useEffect(()=>{
   return (
     <div>
 
-  <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2 mx-auto'>
+  <div className='grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-2 mx-auto w-11/12 lg:w-full xl:w-99%'>
     {
       view.map((job)=><Jobscard job={job} key={job.id}></Jobscard>)
     }
@@ -31,7 +31,7 @@ useEffect(()=>{
     if(viewall){
       window.scrollTo(0,0)
     }
-  }} className='flex justify-center my-6'>
+  }} className='flex justify-center my-28'>
   <div className="relative group inline-block pb-1">
   <span className="text-lg hover:text-green-500">{viewall?'Less Then':<div className='flex items-center gap-2 hover:text-green-500'>
     <p>See More Companies</p>

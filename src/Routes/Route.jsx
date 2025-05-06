@@ -6,6 +6,7 @@ import Applyd from '../Components/Applyd'
 import Contact from '../Components/Contact'
 import Login from '../Authentication/Login'
 import Register from '../Authentication/Register'
+import Details from '../Components/Details'
 
 export  const Route = createBrowserRouter([
   {
@@ -32,6 +33,11 @@ export  const Route = createBrowserRouter([
         path:"/register",
         Component:Register
       },
+      {
+        path:"/details/:id",
+        Component: Details,
+        loader:()=>fetch('/jobs.json')
+      }
     ]
   }
 ])

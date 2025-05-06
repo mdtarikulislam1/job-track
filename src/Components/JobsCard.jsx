@@ -2,22 +2,24 @@ import React from 'react'
 import { FaStar } from "react-icons/fa6";
 import { MdOutlineVerified } from "react-icons/md";
 import { CiLocationOn } from "react-icons/ci";
+import { NavLink } from 'react-router';
 
 
 export default function Jobscard({job}) {
-const {logo,website,jobs,name}=job
+const {logo,website,jobs,name,id}=job
 const {description,title,salary,location}=jobs[0]
-console.log(job)
+// console.log(logo)
+// console.log(job)
   return (
-    <div className='border-2 p-2 md:p-4 rounded-lg border-gray-300 bg-gray-50 hover:shadow-2xl'>
+    <div className='border-2 p-2 md:p-4 rounded-lg border-gray-300 bg-gray-50 transition duration-500 ease-in-out transform hover:scale-105 hover:shadow-2xl'>
     <div className='flex items-center justify-between'>
        <div className='flex items-center gap-1'>
        <a href={website}>
-       <img src={logo} />
+       <img className='w-10 h-10 p-1 border-2 border-gray-400 rounded-full' src={logo} />
        </a>
        <p>{name}</p>
        </div>
-       <button className='bg-green-600 text-white font-semibold hover:bg-green-700 rounded-md py-2 px-5'>View Details</button>
+       <NavLink to={`/details/${id}`}><button className='bg-green-600 text-white font-semibold hover:bg-green-700 rounded-md py-2 px-5'>Details</button></NavLink>
     </div>
     <div className='flex items-center justify-between mt-8'>
         <div>

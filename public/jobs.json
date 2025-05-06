@@ -2,7 +2,7 @@
     {
       "id": "1",
       "name": "TechNova Ltd.",
-      "logo": "https://i.ibb.co/1.png",
+      "logo": "https://i.ibb.co.com/rKqXRVDz/logo-search-grid-1x.png",
       "location": "Dhaka",
       "website": "https://technova.com",
       "industry": "IT",
@@ -10,7 +10,7 @@
         {
           "id": "job-001",
           "title": "Frontend Developer",
-          "bannerImage": "image1.png",
+          "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
           "location": "Remote",
           "salary": "20k-30k",
           "jobType": "Full-time",
@@ -22,7 +22,7 @@
     {
       "id": "2",
       "name": "AgroFuture",
-      "logo": "https://i.ibb.co/2.png",
+      "logo": "https://i.ibb.co.com/vCHFnZ3V/logo-search-grid-1x-1.png",
       "location": "Khulna",
       "website": "https://agrofuture.com",
       "industry": "Agriculture",
@@ -42,7 +42,7 @@
     {
       "id": "3",
       "name": "MediCare",
-      "logo": "https://i.ibb.co/3.png",
+      "logo": "https://i.ibb.co.com/TB2cLyQf/logo-search-grid-1x-2.png",
       "location": "Chittagong",
       "website": "https://medicare.com",
       "industry": "Healthcare",
@@ -62,7 +62,7 @@
     {
       "id": "4",
       "name": "EduSoft",
-      "logo": "https://i.ibb.co/4.png",
+      "logo": "https://i.ibb.co.com/nSdFxpG/logo-search-grid-1x-3.png",
       "location": "Sylhet",
       "website": "https://edusoft.com",
       "industry": "Education",
@@ -82,7 +82,7 @@
     {
       "id": "5",
       "name": "BuildBangla",
-      "logo": "https://i.ibb.co/5.png",
+      "logo": "https://i.ibb.co.com/FbDxw0SR/logo-search-grid-1x-4.png",
       "location": "Rajshahi",
       "website": "https://buildbangla.com",
       "industry": "Construction",
@@ -101,8 +101,8 @@
     },
     {
       "id": "6",
-      "name": "EcoCart",
-      "logo": "https://i.ibb.co/6.png",
+      "name": "Ecocart",
+      "logo": "https://i.ibb.co.com/Z1GbPMqQ/logo-search-grid-1x-5.png",
       "location": "Barisal",
       "website": "https://ecocart.com",
       "industry": "E-Commerce",
@@ -122,7 +122,7 @@
     {
       "id": "7",
       "name": "NewsTime",
-      "logo": "https://i.ibb.co/7.png",
+      "logo": "https://i.ibb.co.com/27676CY0/logo-search-grid-1x-15.png",
       "location": "Dhaka",
       "website": "https://newstime.com",
       "industry": "Media",
@@ -142,7 +142,7 @@
     {
       "id": "8",
       "name": "SmartTech",
-      "logo": "https://i.ibb.co/8.png",
+      "logo": "https://i.ibb.co.com/5gPKRt64/logo-search-grid-1x-14.png",
       "location": "Dhaka",
       "website": "https://smarttech.com",
       "industry": "IT",
@@ -162,7 +162,7 @@
     {
       "id": "9",
       "name": "Foodie",
-      "logo": "https://i.ibb.co/9.png",
+      "logo": "https://i.ibb.co.com/v6mrxkY9/logo-search-grid-1x-13.png",
       "location": "Dhaka",
       "website": "https://foodie.com",
       "industry": "Food Delivery",
@@ -182,7 +182,7 @@
     {
       "id": "10",
       "name": "FinSolve",
-      "logo": "https://i.ibb.co/10.png",
+      "logo": "https://i.ibb.co.com/M5hkRdNP/logo-search-grid-1x-12.png",
       "location": "Dhaka",
       "website": "https://finsolve.com",
       "industry": "Finance",
@@ -202,7 +202,7 @@
     {
       "id": "11",
       "name": "GreenEnergy",
-      "logo": "https://i.ibb.co/11.png",
+      "logo": "https://i.ibb.co.com/Z6MCdWzT/logo-search-grid-1x-11.png",
       "location": "Mymensingh",
       "website": "https://greenenergy.com",
       "industry": "Energy",
@@ -222,7 +222,7 @@
     {
       "id": "12",
       "name": "BDFashion",
-      "logo": "https://i.ibb.co/12.png",
+      "logo": "  https://i.ibb.co.com/b5RrHYCm/logo-search-grid-1x-10.png",
       "location": "Narayanganj",
       "website": "https://bdfashion.com",
       "industry": "Garments",
@@ -242,7 +242,7 @@
     {
       "id": "13",
       "name": "StudyHive",
-      "logo": "https://i.ibb.co/13.png",
+      "logo": "https://i.ibb.co.com/B5nY7qx3/logo-search-grid-1x-9.png",
       "location": "Dhaka",
       "website": "https://studyhive.com",
       "industry": "Education",
@@ -262,7 +262,7 @@
     {
       "id": "14",
       "name": "CleanCity",
-      "logo": "https://i.ibb.co/14.png",
+      "logo": "https://i.ibb.co.com/v5Ck0t9/logo-search-grid-1x-8.png",
       "location": "Dhaka",
       "website": "https://cleancity.com",
       "industry": "Environment",
@@ -282,7 +282,7 @@
     {
       "id": "15",
       "name": "DevHouse",
-      "logo": "https://i.ibb.co/15.png",
+      "logo": "https://i.ibb.co.com/TxkbHGK2/logo-search-grid-1x-7.png",
       "location": "Dhaka",
       "website": "https://devhouse.com",
       "industry": "Software",
@@ -302,7 +302,7 @@
     {
       "id": "16",
       "name": "BizGrow",
-      "logo": "https://i.ibb.co/16.png",
+      "logo": "https://i.ibb.co.com/1fMWtGv9/logo-search-grid-1x-16.png",
       "location": "Dhaka",
       "website": "https://bizgrow.com",
       "industry": "Marketing",
@@ -320,4 +320,3 @@
       ]
     }
   ]
-  
