@@ -7,11 +7,13 @@ import Contact from '../Components/Contact'
 import Login from '../Authentication/Login'
 import Register from '../Authentication/Register'
 import Details from '../Components/Details'
+import Error from '../Components/Error'
 
 export  const Route = createBrowserRouter([
   {
     path:"/",
     Component:Home,
+    errorElement: <Error />,
     children:[
       {
         path:"/",

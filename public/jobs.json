@@ -1,3 +1,4 @@
+
 [
     {
       "id": "1",
@@ -30,7 +31,7 @@
         {
           "id": "job-002",
           "title": "Field Analyst",
-          "bannerImage": "image2.png",
+          "bannerImage": "https://i.ibb.co/9HsxGHN3/download-6.jpg",
           "location": "On-site",
           "salary": "15k-25k",
           "jobType": "Contract",
@@ -50,7 +51,7 @@
         {
           "id": "job-003",
           "title": "Data Entry Assistant",
-          "bannerImage": "image3.png",
+          "bannerImage": "https://i.ibb.co/xSR76xNS/download-20.jpg",
           "location": "On-site",
           "salary": "10k-18k",
           "jobType": "Part-time",
@@ -70,7 +71,7 @@
         {
           "id": "job-004",
           "title": "React Developer",
-          "bannerImage": "image4.png",
+          "bannerImage": "https://i.ibb.co/KptDdcPx/download-19.jpg",
           "location": "Remote",
           "salary": "25k-35k",
           "jobType": "Full-time",
@@ -90,7 +91,7 @@
         {
           "id": "job-005",
           "title": "Project Supervisor",
-          "bannerImage": "image5.png",
+          "bannerImage": "https://i.ibb.co/QFBwyG9M/download-18.jpg",
           "location": "On-site",
           "salary": "30k-45k",
           "jobType": "Full-time",
@@ -110,7 +111,7 @@
         {
           "id": "job-006",
           "title": "UI Designer",
-          "bannerImage": "image6.png",
+          "bannerImage": "https://i.ibb.co/m7s6Y1f/download-15.jpg",
           "location": "Remote",
           "salary": "20k-30k",
           "jobType": "Full-time",
@@ -130,7 +131,7 @@
         {
           "id": "job-007",
           "title": "Content Writer",
-          "bannerImage": "image7.png",
+          "bannerImage": "https://i.ibb.co/7dbQ7BYq/download-16.jpg",
           "location": "Remote",
           "salary": "15k-22k",
           "jobType": "Part-time",
@@ -150,7 +151,7 @@
         {
           "id": "job-008",
           "title": "Backend Developer",
-          "bannerImage": "image8.png",
+          "bannerImage": "https://i.ibb.co/jPytrwrS/download-21.jpg",
           "location": "Remote",
           "salary": "30k-40k",
           "jobType": "Full-time",
@@ -170,7 +171,7 @@
         {
           "id": "job-009",
           "title": "Delivery Rider",
-          "bannerImage": "image9.png",
+          "bannerImage": "https://i.ibb.co/d4xQ6WyD/download-14.jpg",
           "location": "Dhaka",
           "salary": "12k-18k",
           "jobType": "Shift-based",
@@ -190,7 +191,7 @@
         {
           "id": "job-010",
           "title": "Accounts Manager",
-          "bannerImage": "image10.png",
+          "bannerImage": "https://i.ibb.co/r2QDpM1F/download-7.jpg",
           "location": "On-site",
           "salary": "35k-50k",
           "jobType": "Full-time",
@@ -210,7 +211,7 @@
         {
           "id": "job-011",
           "title": "Solar Engineer",
-          "bannerImage": "image11.png",
+          "bannerImage": "https://i.ibb.co/RTY8Q6hZ/download-12.jpg",
           "location": "Field",
           "salary": "40k-55k",
           "jobType": "Full-time",
@@ -230,7 +231,7 @@
         {
           "id": "job-012",
           "title": "Quality Checker",
-          "bannerImage": "image12.png",
+          "bannerImage": "https://i.ibb.co/dsWHBMdF/download-11.jpg",
           "location": "Factory",
           "salary": "15k-20k",
           "jobType": "Full-time",
@@ -250,7 +251,7 @@
         {
           "id": "job-013",
           "title": "Course Instructor",
-          "bannerImage": "image13.png",
+          "bannerImage": " https://i.ibb.co/GQvZ5Jqt/download-10.jpg",
           "location": "Online",
           "salary": "20k-35k",
           "jobType": "Part-time",
@@ -270,7 +271,7 @@
         {
           "id": "job-014",
           "title": "Cleaner",
-          "bannerImage": "image14.png",
+          "bannerImage": "https://i.ibb.co/DPRgPpFL/download-9.jpg",
           "location": "City Area",
           "salary": "10k-15k",
           "jobType": "Shift-based",
@@ -290,7 +291,7 @@
         {
           "id": "job-015",
           "title": "Full Stack Developer",
-          "bannerImage": "image15.png",
+          "bannerImage": "https://i.ibb.co/gQJv9x3/download-8.jpg",
           "location": "Remote",
           "salary": "40k-60k",
           "jobType": "Full-time",
@@ -310,7 +311,7 @@
         {
           "id": "job-016",
           "title": "Digital Marketer",
-          "bannerImage": "image16.png",
+          "bannerImage": "https://i.ibb.co/r2QDpM1F/download-7.jpg",
           "location": "Remote",
           "salary": "25k-35k",
           "jobType": "Full-time",
@@ -320,3 +321,9 @@
       ]
     }
   ]
+
+
+
+ 
+
+

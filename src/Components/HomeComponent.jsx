@@ -45,7 +45,7 @@ useEffect(()=>{
        alt="office photo"
         />
      <img
-      className='w-96 mb-3 rounded-xl shadow-2xl'
+      className='w-96 mb-3 rounded-xl shadow-2xl rotate-in'
       src="https://i.ibb.co.com/274qLZqC/istockphoto-1486287149-612x612.jpg"
       alt="office photo"
      />

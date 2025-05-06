@@ -19,7 +19,7 @@ const {description,title,salary,location}=jobs[0]
        </a>
        <p>{name}</p>
        </div>
-       <NavLink to={`/details/${id}`}><button className='bg-green-600 text-white font-semibold hover:bg-green-700 rounded-md py-2 px-5'>Details</button></NavLink>
+       <NavLink to={`/details/${id}`}><button className='bg-green-600 text-white font-semibold hover:bg-green-700 rounded-md py-2 px-5 hover:rotate-4'>Details</button></NavLink>
     </div>
     <div className='flex items-center justify-between mt-8'>
         <div>
