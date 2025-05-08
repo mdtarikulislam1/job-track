@@ -1,9 +1,12 @@
-import React from 'react'
+import React, { useEffect } from 'react'
 import Navber from './Navber'
 import { Outlet } from 'react-router'
 import Footer from './Footer'
 
 export default function Home() {
+  useEffect(() => {
+    document.title = 'Home';
+  }, []);
   return (
    <>
    <Navber/>

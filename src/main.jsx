@@ -3,13 +3,16 @@ import { createRoot } from 'react-dom/client'
 import './index.css'
 import {RouterProvider} from"react-router";
 import { Route } from './Routes/Route';
+import AuthContext from './Firebase/AuthContext';
 
 
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
-   <RouterProvider router={Route} >
 
-   </RouterProvider>
+ <AuthContext>
+ <RouterProvider router={Route} >
+</RouterProvider>
+ </AuthContext>
   </StrictMode>
 )

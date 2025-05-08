@@ -37,9 +37,10 @@ export  const Route = createBrowserRouter([
       },
       {
         path:"/details/:id",
-        Component: Details,
+        element:<Details></Details>,
         loader:()=>fetch('/jobs.json')
-      }
+      },
+     
     ]
   }
 ])

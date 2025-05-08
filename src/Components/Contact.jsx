@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 
 const Contact = () => {
   const [formData, setFormData] = useState({
@@ -6,7 +6,9 @@ const Contact = () => {
     email: '',
     message: ''
   });
-
+  useEffect(() => {
+    document.title = 'Contact';
+  }, []);
   const handleChange = (e) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
@@ -14,7 +16,6 @@ const Contact = () => {
 
   const handleSubmit = (e) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
     alert('Thanks for contacting us!');
     setFormData({ name: '', email: '', message: '' });
   };

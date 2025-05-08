@@ -1,15 +1,36 @@
-import React from 'react';
+import React, { use, useEffect } from 'react';
+import { Auth } from '../Firebase/AuthContext';
+import { useNavigate } from 'react-router';
 
 const Login = () => {
+  const navigate = useNavigate();
+ useEffect(() => {
+    document.title = 'Login';
+  }, []);
+const { login}= use(Auth)
+  const handleLogin=(e)=>{
+    e.preventDefault()
+    const email= e.target.email.value
+    const password= e.target.password.value
+    login(email,password).then((result)=>{
+      const user = result.user
+      navigate('/');
+    }).catch((error) => {
+      const errorCode = error.code;
+      const errorMessage = error.message;
+      alert(errorCode,errorMessage)
+    });
+  }
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100 p-4">
       <div className="w-full max-w-sm bg-white p-8 rounded-xl shadow-md">
         <h2 className="text-2xl font-bold text-center mb-6">Login to Your Account</h2>
 
-        <form className="space-y-4">
+        <form onSubmit={handleLogin} className="space-y-4">
           <div>
             <label className="block text-sm font-medium mb-1">Email</label>
             <input
+             name='email'
               type="email"
               placeholder="Enter your email"
               className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"
@@ -20,6 +41,8 @@ const Login = () => {
           <div>
             <label className="block text-sm font-medium mb-1">Password</label>
             <input
+             name='password'
+              minLength={6}
               type="password"
               placeholder="Enter your password"
               className="w-full px-4 py-2 border border-gray-300 rounded focus:outline-none focus:ring-2 focus:ring-blue-500"

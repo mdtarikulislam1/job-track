@@ -1,7 +1,19 @@
-import React from 'react'
+import React, { use } from 'react'
 import { NavLink } from 'react-router'
+import { Auth } from '../Firebase/AuthContext'
 
 export default function Navber() {
+const {user,logOut}=use(Auth)
+
+const handleLogout = ()=>{
+ logOut().then(() => {
+  alert('Sign-out successful.')
+}).catch((error) => {
+  // An error happened.
+  alert(error)
+});
+}
+
   return (
     <div className='sticky top-0 z-50'>
        <div className="navbar bg-base-100 shadow-sm md:px-10">
@@ -30,9 +42,15 @@ export default function Navber() {
       <li><NavLink to="/contact" className={({isActive})=>isActive?'font-semibold text-xl text-green-500':''}>Contact</NavLink></li>
     </ul>
   </div>
-  <div className="navbar-end flex gap-4">
-   <NavLink to="/login" className={({isActive})=>isActive?'font-semibold text-xl text-green-500':''}>Login</NavLink>
-   <NavLink to="/register" className={({isActive})=>isActive?'font-semibold text-xl text-green-500':''}>Register</NavLink>
+  <div className="navbar-end">
+   
+    <img src={'xc'} alt="" />
+    {
+      user?
+      <button onClick={handleLogout} className='btn bg-black text-white'>Logout</button>
+      :
+      <NavLink to="/login" className={({isActive})=>isActive?'font-semibold text-xl text-green-500':''}>Login</NavLink>
+    }
   </div>
 </div>
     </div>

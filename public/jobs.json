@@ -1,6 +1,6 @@
 
 [
-    {
+  {
       "id": "1",
       "name": "TechNova Ltd.",
       "logo": "https://i.ibb.co.com/rKqXRVDz/logo-search-grid-1x.png",
@@ -8,178 +8,268 @@
       "website": "https://technova.com",
       "industry": "IT",
       "jobs": [
-        {
-          "id": "job-001",
-          "title": "Frontend Developer",
-          "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
-          "location": "Remote",
-          "salary": "20k-30k",
-          "jobType": "Full-time",
-          "description": "Build and maintain UI components",
-          "requirements": ["HTML", "CSS", "JavaScript"]
-        }
+          {
+              "id": "job-001",
+              "title": "Frontend Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "20k-30k",
+              "jobType": "Full-time",
+              "description": "Build and maintain UI components",
+              "requirements": ["HTML", "CSS", "JavaScript"]
+          },
+          {
+              "id": "job-002",
+              "title": "Backend Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Dhaka",
+              "salary": "40k-60k",
+              "jobType": "Full-time",
+              "description": "Build server-side logic and APIs",
+              "requirements": ["Node.js", "Express", "MongoDB"]
+          }
       ]
-    },
-    {
+  },
+  {
       "id": "2",
-      "name": "AgroFuture",
-      "logo": "https://i.ibb.co.com/vCHFnZ3V/logo-search-grid-1x-1.png",
-      "location": "Khulna",
-      "website": "https://agrofuture.com",
-      "industry": "Agriculture",
-      "jobs": [
-        {
-          "id": "job-002",
-          "title": "Field Analyst",
-          "bannerImage": "https://i.ibb.co/9HsxGHN3/download-6.jpg",
-          "location": "On-site",
-          "salary": "15k-25k",
-          "jobType": "Contract",
-          "description": "Survey field data and report",
-          "requirements": ["Excel", "Field Work", "Reporting"]
-        }
-      ]
-    },
-    {
-      "id": "3",
-      "name": "MediCare",
-      "logo": "https://i.ibb.co.com/TB2cLyQf/logo-search-grid-1x-2.png",
+      "name": "Digital Solutions Inc.",
+      "logo": "https://i.ibb.co.com/M5hkRdNP/logo-search-grid-1x-12.png",
       "location": "Chittagong",
-      "website": "https://medicare.com",
-      "industry": "Healthcare",
+      "website": "https://digitalsolutions.com",
+      "industry": "Software",
       "jobs": [
-        {
-          "id": "job-003",
-          "title": "Data Entry Assistant",
-          "bannerImage": "https://i.ibb.co/xSR76xNS/download-20.jpg",
-          "location": "On-site",
-          "salary": "10k-18k",
-          "jobType": "Part-time",
-          "description": "Insert patient records into system",
-          "requirements": ["Typing", "MS Office", "Accuracy"]
-        }
+          {
+              "id": "job-003",
+              "title": "Product Manager",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Chittagong",
+              "salary": "50k-80k",
+              "jobType": "Full-time",
+              "description": "Lead product development and strategy",
+              "requirements": ["Leadership", "Project Management", "Agile"]
+          },
+          {
+              "id": "job-004",
+              "title": "Mobile Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "30k-50k",
+              "jobType": "Part-time",
+              "description": "Develop mobile apps for Android and iOS",
+              "requirements": ["React Native", "Android", "iOS"]
+          }
       ]
-    },
-    {
-      "id": "4",
-      "name": "EduSoft",
-      "logo": "https://i.ibb.co.com/nSdFxpG/logo-search-grid-1x-3.png",
+  },
+  {
+      "id": "3",
+      "name": "Creative Studios",
+      "logo": "https://i.ibb.co.com/Z6MCdWzT/logo-search-grid-1x-11.png",
       "location": "Sylhet",
-      "website": "https://edusoft.com",
-      "industry": "Education",
+      "website": "https://creativestudios.com",
+      "industry": "Design",
       "jobs": [
-        {
-          "id": "job-004",
-          "title": "React Developer",
-          "bannerImage": "https://i.ibb.co/KptDdcPx/download-19.jpg",
-          "location": "Remote",
-          "salary": "25k-35k",
-          "jobType": "Full-time",
-          "description": "Develop and maintain learning platform",
-          "requirements": ["React", "Tailwind", "Git"]
-        }
+          {
+              "id": "job-005",
+              "title": "Graphic Designer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Sylhet",
+              "salary": "15k-25k",
+              "jobType": "Full-time",
+              "description": "Create visual concepts and designs",
+              "requirements": ["Photoshop", "Illustrator", "Design Principles"]
+          },
+          {
+              "id": "job-006",
+              "title": "UI/UX Designer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "25k-40k",
+              "jobType": "Contract",
+              "description": "Design user interfaces and enhance user experiences",
+              "requirements": ["Sketch", "Figma", "User Testing"]
+          }
       ]
-    },
-    {
-      "id": "5",
-      "name": "BuildBangla",
-      "logo": "https://i.ibb.co.com/FbDxw0SR/logo-search-grid-1x-4.png",
+  },
+  {
+      "id": "4",
+      "name": "Innovative Tech Solutions",
+      "logo": " https://i.ibb.co.com/b5RrHYCm/logo-search-grid-1x-10.png",
       "location": "Rajshahi",
-      "website": "https://buildbangla.com",
-      "industry": "Construction",
+      "website": "https://innovativetechsolutions.com",
+      "industry": "Software",
       "jobs": [
-        {
-          "id": "job-005",
-          "title": "Project Supervisor",
-          "bannerImage": "https://i.ibb.co/QFBwyG9M/download-18.jpg",
-          "location": "On-site",
-          "salary": "30k-45k",
-          "jobType": "Full-time",
-          "description": "Oversee building projects",
-          "requirements": ["Leadership", "Planning", "AutoCAD"]
-        }
+          {
+              "id": "job-007",
+              "title": "DevOps Engineer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Rajshahi",
+              "salary": "40k-60k",
+              "jobType": "Full-time",
+              "description": "Manage and automate infrastructure",
+              "requirements": ["AWS", "Docker", "Linux"]
+          },
+          {
+              "id": "job-008",
+              "title": "QA Tester",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Dhaka",
+              "salary": "25k-40k",
+              "jobType": "Full-time",
+              "description": "Ensure quality assurance of software products",
+              "requirements": ["Manual Testing", "Automation", "Bug Reporting"]
+          }
       ]
-    },
-    {
+  },
+  {
+      "id": "5",
+      "name": "DataWorks",
+      "logo": "https://i.ibb.co.com/B5nY7qx3/logo-search-grid-1x-9.png",
+      "location": "Khulna",
+      "website": "https://dataworks.com",
+      "industry": "Data Analytics",
+      "jobs": [
+          {
+              "id": "job-009",
+              "title": "Data Analyst",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Khulna",
+              "salary": "30k-50k",
+              "jobType": "Full-time",
+              "description": "Analyze and interpret complex data",
+              "requirements": ["Excel", "SQL", "Python"]
+          },
+          {
+              "id": "job-010",
+              "title": "Machine Learning Engineer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "50k-80k",
+              "jobType": "Full-time",
+              "description": "Develop machine learning models",
+              "requirements": ["Python", "TensorFlow", "Data Science"]
+          }
+      ]
+  },
+  {
       "id": "6",
-      "name": "Ecocart",
-      "logo": "https://i.ibb.co.com/Z1GbPMqQ/logo-search-grid-1x-5.png",
-      "location": "Barisal",
-      "website": "https://ecocart.com",
-      "industry": "E-Commerce",
+      "name": "BlueWave Technologies",
+      "logo": "https://i.ibb.co.com/B5nY7qx3/logo-search-grid-1x-9.png",
+      "location": "Dhaka",
+      "website": "https://bluewave.com",
+      "industry": "Tech",
       "jobs": [
-        {
-          "id": "job-006",
-          "title": "UI Designer",
-          "bannerImage": "https://i.ibb.co/m7s6Y1f/download-15.jpg",
-          "location": "Remote",
-          "salary": "20k-30k",
-          "jobType": "Full-time",
-          "description": "Design mobile and web UI",
-          "requirements": ["Figma", "UX", "Creativity"]
-        }
+          {
+              "id": "job-011",
+              "title": "Full-stack Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Dhaka",
+              "salary": "40k-70k",
+              "jobType": "Full-time",
+              "description": "Develop both frontend and backend applications",
+              "requirements": ["React", "Node.js", "MongoDB"]
+          },
+          {
+              "id": "job-012",
+              "title": "Network Engineer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Dhaka",
+              "salary": "30k-50k",
+              "jobType": "Full-time",
+              "description": "Design and maintain network systems",
+              "requirements": ["Cisco", "Networking", "Linux"]
+          }
       ]
-    },
-    {
+  },
+  {
       "id": "7",
-      "name": "NewsTime",
-      "logo": "https://i.ibb.co.com/27676CY0/logo-search-grid-1x-15.png",
-      "location": "Dhaka",
-      "website": "https://newstime.com",
-      "industry": "Media",
+      "name": "WebWizards",
+      "logo": "https://i.ibb.co.com/TxkbHGK2/logo-search-grid-1x-7.png",
+      "location": "Barisal",
+      "website": "https://webwizards.com",
+      "industry": "Web Development",
       "jobs": [
-        {
-          "id": "job-007",
-          "title": "Content Writer",
-          "bannerImage": "https://i.ibb.co/7dbQ7BYq/download-16.jpg",
-          "location": "Remote",
-          "salary": "15k-22k",
-          "jobType": "Part-time",
-          "description": "Write articles for online news",
-          "requirements": ["English", "Research", "Writing"]
-        }
+          {
+              "id": "job-013",
+              "title": "React Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Barisal",
+              "salary": "25k-45k",
+              "jobType": "Full-time",
+              "description": "Develop React applications",
+              "requirements": ["React", "JavaScript", "HTML"]
+          },
+          {
+              "id": "job-014",
+              "title": "WordPress Developer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "20k-40k",
+              "jobType": "Contract",
+              "description": "Develop WordPress sites and themes",
+              "requirements": ["PHP", "WordPress", "CSS"]
+          }
       ]
-    },
-    {
+  },
+  {
       "id": "8",
-      "name": "SmartTech",
-      "logo": "https://i.ibb.co.com/5gPKRt64/logo-search-grid-1x-14.png",
-      "location": "Dhaka",
-      "website": "https://smarttech.com",
-      "industry": "IT",
+      "name": "Creative Minds",
+      "logo": "https://i.ibb.co.com/1fMWtGv9/logo-search-grid-1x-16.png",
+      "location": "Rajshahi",
+      "website": "https://creativeminds.com",
+      "industry": "Creative",
       "jobs": [
-        {
-          "id": "job-008",
-          "title": "Backend Developer",
-          "bannerImage": "https://i.ibb.co/jPytrwrS/download-21.jpg",
-          "location": "Remote",
-          "salary": "30k-40k",
-          "jobType": "Full-time",
-          "description": "Build APIs with Node.js",
-          "requirements": ["Node.js", "MongoDB", "Express"]
-        }
+          {
+              "id": "job-015",
+              "title": "Animator",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Rajshahi",
+              "salary": "20k-35k",
+              "jobType": "Full-time",
+              "description": "Create animations and motion graphics",
+              "requirements": ["After Effects", "Cinema 4D", "Animation"]
+          },
+          {
+              "id": "job-016",
+              "title": "Video Editor",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Dhaka",
+              "salary": "25k-50k",
+              "jobType": "Part-time",
+              "description": "Edit videos and create visual content",
+              "requirements": ["Premiere Pro", "Final Cut Pro", "Video Editing"]
+          }
       ]
-    },
-    {
+  },
+  {
       "id": "9",
-      "name": "Foodie",
-      "logo": "https://i.ibb.co.com/v6mrxkY9/logo-search-grid-1x-13.png",
-      "location": "Dhaka",
-      "website": "https://foodie.com",
-      "industry": "Food Delivery",
+      "name": "SmartTech Solutions",
+      "logo": "https://i.ibb.co.com/rKqXRVDz/logo-search-grid-1x.png",
+      "location": "Khulna",
+      "website": "https://smarttech.com",
+      "industry": "Tech",
       "jobs": [
-        {
-          "id": "job-009",
-          "title": "Delivery Rider",
-          "bannerImage": "https://i.ibb.co/d4xQ6WyD/download-14.jpg",
-          "location": "Dhaka",
-          "salary": "12k-18k",
-          "jobType": "Shift-based",
-          "description": "Deliver food to customers",
-          "requirements": ["Driving", "Smartphone", "Punctuality"]
-        }
+          {
+              "id": "job-017",
+              "title": "AI Engineer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Khulna",
+              "salary": "60k-90k",
+              "jobType": "Full-time",
+              "description": "Develop artificial intelligence models",
+              "requirements": ["Python", "TensorFlow", "AI"]
+          },
+          {
+              "id": "job-018",
+              "title": "Cloud Engineer",
+              "bannerImage": "https://i.ibb.co.com/XxnwCPCv/unnamed.webp",
+              "location": "Remote",
+              "salary": "50k-75k",
+              "jobType": "Full-time",
+              "description": "Design and manage cloud infrastructure",
+              "requirements": ["AWS", "Azure", "Cloud Architecture"]
+          }
       ]
-    },
+  },
     {
       "id": "10",
       "name": "FinSolve",

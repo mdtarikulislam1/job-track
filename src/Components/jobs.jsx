@@ -1,9 +1,11 @@
 import React, { useEffect, useState } from 'react'
 import { SlArrowRightCircle } from "react-icons/sl";
 import Jobscard from './Jobscard';
+import OurMission from './OurMission';
+import AOS from 'aos';
+import 'aos/dist/aos.css';
 export default function Jobs({data}) {
-    // console.log(data)
-
+    
 const [view,setView]=useState([])
 const [viewall,setViewall]=useState(false)
 useEffect(()=>{
@@ -15,7 +17,10 @@ useEffect(()=>{
     setView(data.slice(0,12))
   }
 },[data,viewall])
-// console.log(view)
+
+useEffect(() => {
+  AOS.init({ duration: 1000 });
+}, []);
 
   return (
     <div>
@@ -39,6 +44,9 @@ useEffect(()=>{
   </div>}</span>
   <span className="absolute left-0 bottom-0 h-[2px] w-0 bg-green-500 transition-all duration-500 group-hover:w-full"></span>
 </div>
+  </div>
+  <div>
+    <OurMission></OurMission>
   </div>
     </div>
   )
